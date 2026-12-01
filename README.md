@@ -12,6 +12,10 @@ A Streamlit app that guides a facilitator and a participant through a full usabi
 ![Altair](https://img.shields.io/badge/Altair-charts-1F77B4?style=for-the-badge)
 ![SUS](https://img.shields.io/badge/SUS-score-0CA30C?style=for-the-badge)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://usability-testing-toolfiu.streamlit.app)
+
+**👉 [Try it live: usability-testing-toolfiu.streamlit.app](https://usability-testing-toolfiu.streamlit.app)**
+
 <img src="screenshots/report.jpg" alt="Usability report" width="85%">
 
 </div>
@@ -71,6 +75,12 @@ flowchart LR
 ---
 
 ## 🚀 Run it
+
+**Online:** open **[usability-testing-toolfiu.streamlit.app](https://usability-testing-toolfiu.streamlit.app)** — nothing to install.
+
+> ⚠️ The online demo is shared: anyone with the link sees the saved data, and it resets when the app restarts. For real tests, run it locally.
+
+**Locally:**
 
 ```bash
 git clone https://github.com/PieroEB/usability-testing-tool.git
